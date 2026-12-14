@@ -1,0 +1,16 @@
+{
+  "series": "mis-promo",
+  "id": "v2.1",
+  "voicePreset": "blend",
+  "scenes": [
+    {"id": "hook", "type": "promo", "narration": "Many offices. Hundreds of devices. And no clear picture of any of it."},
+    {"id": "hq", "type": "promo", "narration": "This is MIS: one place for everything. Search for a printer, and you see where it is, who owns it, and when it was last seen."},
+    {"id": "tower", "type": "promo", "narration": "An office firewall blocks everything coming in. So the Tower calls out instead. Nothing opens inbound, and HQ still sees every office, and tells you when one goes dark."},
+    {"id": "outpost", "type": "promo", "narration": "Someone plugs in a device nobody knows. Scans find what is really there, and you decide where it belongs."},
+    {"id": "vault", "type": "promo", "narration": "No shared passwords. Engineers sign in with their own SSH key, grab files, and vault-cli does the same from the terminal."},
+    {"id": "vpc", "type": "promo", "narration": "Different places. Different networks. Nothing can reach anything. Join once, and every device is on one private network, reached by name. Ping just works. Files, mail, printers: it behaves like your office network, wherever people are. And it works on strict networks too: UDP, then WebSocket, then SSH on port 443."},
+    {"id": "safe", "type": "promo", "narration": "Safe by design: outbound only, your own key, signed requests, and every action on the record."},
+    {"id": "grew", "type": "promo", "narration": "It grew fast: HQ and towers in October, the VPC in November, Files and the Networks panel in December."},
+    {"id": "close", "type": "promo", "narration": "That's MIS, the Management Information System. One network, wherever you are."}
+  ]
+}

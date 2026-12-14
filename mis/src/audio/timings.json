@@ -1,0 +1,186 @@
+{
+  "series": "mis-promo",
+  "ep": "v2",
+  "fps": 30,
+  "voicePreset": "blend",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "promo",
+      "durationSec": 4.697,
+      "sentences": [
+        {
+          "text": "Many offices.",
+          "startSec": 0.15,
+          "endSec": 1.011
+        },
+        {
+          "text": "Hundreds of devices.",
+          "startSec": 1.311,
+          "endSec": 2.534
+        },
+        {
+          "text": "And no clear picture of any of it.",
+          "startSec": 2.834,
+          "endSec": 4.397
+        }
+      ]
+    },
+    {
+      "id": "hq",
+      "type": "promo",
+      "durationSec": 7.851,
+      "sentences": [
+        {
+          "text": "This is MIS: one place for everything.",
+          "startSec": 0.15,
+          "endSec": 2.675
+        },
+        {
+          "text": "Search for a printer, and you see where it is, who owns it, and when it was last seen.",
+          "startSec": 2.975,
+          "endSec": 7.551
+        }
+      ]
+    },
+    {
+      "id": "tower",
+      "type": "promo",
+      "durationSec": 10.857,
+      "sentences": [
+        {
+          "text": "An office firewall blocks everything coming in.",
+          "startSec": 0.15,
+          "endSec": 2.795
+        },
+        {
+          "text": "So the Tower calls out instead.",
+          "startSec": 3.095,
+          "endSec": 4.615
+        },
+        {
+          "text": "Nothing opens inbound, and HQ still sees every office, and tells you when one goes dark.",
+          "startSec": 4.915,
+          "endSec": 10.557
+        }
+      ]
+    },
+    {
+      "id": "outpost",
+      "type": "promo",
+      "durationSec": 6.591,
+      "sentences": [
+        {
+          "text": "Someone plugs in a device nobody knows.",
+          "startSec": 0.15,
+          "endSec": 2.487
+        },
+        {
+          "text": "Scans find what is really there, and you decide where it belongs.",
+          "startSec": 2.787,
+          "endSec": 6.291
+        }
+      ]
+    },
+    {
+      "id": "vault",
+      "type": "promo",
+      "durationSec": 8.529,
+      "sentences": [
+        {
+          "text": "No shared passwords.",
+          "startSec": 0.15,
+          "endSec": 1.335
+        },
+        {
+          "text": "Engineers sign in with their own SSH key, grab files, and vault-cli does the same from the terminal.",
+          "startSec": 1.635,
+          "endSec": 8.229
+        }
+      ]
+    },
+    {
+      "id": "vpc",
+      "type": "promo",
+      "durationSec": 22.636,
+      "sentences": [
+        {
+          "text": "Different places.",
+          "startSec": 0.15,
+          "endSec": 1.096
+        },
+        {
+          "text": "Different networks.",
+          "startSec": 1.396,
+          "endSec": 2.337
+        },
+        {
+          "text": "Nothing can reach anything.",
+          "startSec": 2.637,
+          "endSec": 3.874
+        },
+        {
+          "text": "Join once, and every device is on one private network, reached by name.",
+          "startSec": 4.174,
+          "endSec": 8.646
+        },
+        {
+          "text": "Ping just works.",
+          "startSec": 8.946,
+          "endSec": 9.864
+        },
+        {
+          "text": "Files, mail, printers: it behaves like your office network, wherever people are.",
+          "startSec": 10.164,
+          "endSec": 14.955
+        },
+        {
+          "text": "And it works on strict networks too: UDP, then WebSocket, then SSH on port 443.",
+          "startSec": 15.255,
+          "endSec": 22.336
+        }
+      ]
+    },
+    {
+      "id": "safe",
+      "type": "promo",
+      "durationSec": 6.188,
+      "sentences": [
+        {
+          "text": "Safe by design: outbound only, your own key, signed requests, and every action on the record.",
+          "startSec": 0.15,
+          "endSec": 5.888
+        }
+      ]
+    },
+    {
+      "id": "grew",
+      "type": "promo",
+      "durationSec": 7.566,
+      "sentences": [
+        {
+          "text": "It grew fast: HQ and towers in October, the VPC in November, Files and the Networks panel in December.",
+          "startSec": 0.15,
+          "endSec": 7.266
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "type": "promo",
+      "durationSec": 5.43,
+      "sentences": [
+        {
+          "text": "That's MIS, the Management Information System.",
+          "startSec": 0.15,
+          "endSec": 3.173
+        },
+        {
+          "text": "One network, wherever you are.",
+          "startSec": 3.473,
+          "endSec": 5.13
+        }
+      ]
+    }
+  ]
+}
